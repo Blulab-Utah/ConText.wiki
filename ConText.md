@@ -1,5 +1,3 @@
-# ConText
-
 The ConText project contains original ConText algorithm code.  Attributions and more information can be found in
 src/main/java/edu/utah/bioinformatics/context/README.
 
